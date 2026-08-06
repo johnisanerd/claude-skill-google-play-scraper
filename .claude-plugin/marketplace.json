@@ -1,0 +1,30 @@
+{
+  "name": "claude-skill-google-play-scraper",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Google Play Scraper. Apps, Listings, Reviews as Structured JSON, powered by the Apify Google Play API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-google-play-scraper",
+      "source": "./apify-google-play-scraper",
+      "skills": "./",
+      "description": "Search returns ranked apps with title, developer, rating, downloads band, and package name; product mode returns the full listing with version, update dates, content rating, ads and IAP flags, and data safety declarations; reviews mode returns text with rating, likes, and dates. ",
+      "keywords": [
+        "google",
+        "play",
+        "scraper",
+        "apify",
+        "json",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
